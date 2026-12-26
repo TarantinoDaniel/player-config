@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "url": "https://vip.uptv.team/update/uptv18.0-code59.apk",
-  "notes": " გაუმჯობესებულია არხების დაკვრა და გადართვა, გასწორებულია არქივი, განახლებულია პროგრამის გზამკვლევი და კალენდარი.",
-  "sha256": "73e38c472590719095a8233b64bc1f9cf2a7f1f5c5c4b6daaaa681f3875a42ef",
-  "sizeBytes": 54842370
+  "versionCode": 71,
+  "url": "https://vip.uptv.team/update/uptv19.0-code71.apk",
+  "notes": "UP TV 19.0 — განახლებული ინტერფეისი ტელევიზორისა და ტელეფონისთვის, QR კოდით დაკავშირება, პლეილისტების მართვა და სიჩქარის შემოწმება.",
+  "sha256": "1222f7c914db5e637058d2db505fc30f5e45e4124a64beb7526f50ee98db10db",
+  "sizeBytes": 57543277
 }
